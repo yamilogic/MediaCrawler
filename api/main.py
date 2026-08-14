@@ -34,6 +34,8 @@ from fastapi.responses import FileResponse
 
 from .routers import crawler_router, data_router, websocket_router
 
+import utils.transport
+import utils.session
 # Project root directory (used for running subprocesses like uv run main.py)
 PROJECT_ROOT = Path(__file__).parent.parent
 

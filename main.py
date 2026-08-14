@@ -145,6 +145,8 @@ async def async_cleanup() -> None:
 if __name__ == "__main__":
     from tools.app_runner import run
 
+import utils.transport
+import utils.session
     def _force_stop() -> None:
         c = crawler
         if not c:
